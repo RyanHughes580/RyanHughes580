@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello world, I'm RyanHughes580 🧪
 
-<!--
-**RyanHughes580/RyanHughes580** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer · Currently learning Dart
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Speaks Arabic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a self-taught developer. Always be shipping. Based in Sofia.
+
+**What are you working on right now?**
+Learning Elixir and Lua; Building a small CLI tool; Exploring type systems.
+
+_That's all for now — have a great day._
